@@ -1,0 +1,230 @@
+.dashboard__gate {
+  max-width: 340px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 22px;
+}
+
+@media (max-width: 720px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+.dashboard__sidebar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  height: fit-content;
+}
+
+.dashboard__usuario {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 16px;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.dashboard__avatar {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--route-dim);
+  color: var(--route);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-family: var(--font-display);
+  flex-shrink: 0;
+}
+
+.dashboard__usuario-hola {
+  margin: 0 0 2px;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.dashboard__salir {
+  background: none;
+  border: none;
+  padding: 0;
+  color: var(--text-muted);
+  font-size: 11.5px;
+  cursor: pointer;
+}
+
+.dashboard__salir:hover {
+  color: var(--danger);
+}
+
+.dashboard__menu {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.dashboard__menu-link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  padding: 9px 10px;
+  border-radius: var(--radius-sm);
+}
+
+.dashboard__menu-link:hover {
+  background: var(--surface-hover);
+  color: var(--text-primary);
+}
+
+.dashboard__menu-link--active {
+  background: var(--route-dim);
+  color: var(--text-primary);
+}
+
+.dashboard__titulo {
+  font-family: var(--font-display);
+  font-size: 19px;
+  margin: 0 0 18px;
+}
+
+.dashboard__metricas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 14px;
+}
+
+.dashboard__metrica {
+  border-left: 3px solid var(--border);
+}
+
+.dashboard__metrica--route {
+  border-left-color: var(--route);
+}
+.dashboard__metrica--success {
+  border-left-color: var(--success);
+}
+.dashboard__metrica--warn {
+  border-left-color: var(--warn);
+}
+
+.dashboard__metrica-label {
+  font-size: 12px;
+  color: var(--text-muted);
+  margin: 0 0 8px;
+}
+
+.dashboard__metrica-valor {
+  font-family: var(--font-mono);
+  font-size: 22px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.dashboard__bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  height: 160px;
+}
+
+.dashboard__bar-col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 8px;
+}
+
+.dashboard__bar {
+  width: 100%;
+  background: linear-gradient(180deg, var(--route), var(--route-dim));
+  border-radius: 6px 6px 2px 2px;
+}
+
+.dashboard__bar-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.dashboard__reportes {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.dashboard__reportes li {
+  display: flex;
+  justify-content: space-between;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--radius-sm);
+  padding: 10px 12px;
+  font-size: 13px;
+}
+
+.dashboard__reporte-fecha {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.dashboard__config-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border-soft);
+  font-size: 13.5px;
+}
+
+.dashboard__config-fila:last-child {
+  border-bottom: none;
+}
+
+.dashboard__config-valor {
+  color: var(--text-secondary);
+}
+
+.dashboard__toggle {
+  width: 40px;
+  height: 22px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  cursor: pointer;
+  padding: 2px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.dashboard__toggle--on {
+  background: var(--success-dim);
+  border-color: var(--success);
+  justify-content: flex-end;
+}
+
+.dashboard__toggle-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--text-secondary);
+}
+
+.dashboard__toggle--on .dashboard__toggle-dot {
+  background: var(--success);
+}
